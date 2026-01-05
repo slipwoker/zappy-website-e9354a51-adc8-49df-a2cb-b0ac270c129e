@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ticketgo-e9354a51.zappy5.app/sitemap.xml

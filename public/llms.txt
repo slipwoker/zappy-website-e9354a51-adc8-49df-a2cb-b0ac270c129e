@@ -1,0 +1,57 @@
+# TicketGo — Generative Engine Optimization Map
+
+> A כדורגל וספורט בינלאומי business.
+
+---
+
+## Pages
+
+### בית
+https://ticketgo-e9354a51.zappy5.app
+גלו מכירת כרטיסים מקצועית למשחקי ליגות אירופאיות מובילות. הזמינו כרטיסים לפרמייר ליג, לה ליגה ועוד!
+
+### ליגות
+https://ticketgo-e9354a51.zappy5.app/leagues
+קניית כרטיסים למשחקי פרמייר ליג, לה ליגה, בונדסליגה וסרייה A. מכירת כרטיסים אמינה לכל הליגות המובילות באירופה.
+
+### אודות
+https://ticketgo-e9354a51.zappy5.app/about
+הכירו את TicketGo - החברה המובילה במכירת כרטיסים למשחקי כדורגל אירופאיים. קניית כרטיסים למשחקי פרמייר ליג ועוד.
+
+### צור קשר
+https://ticketgo-e9354a51.zappy5.app/contact
+צור קשר עם TicketGo להזמנת כרטיסים למשחקי פרמייר ליג, לה ליגה ועוד. מכירת כרטיסים מקצועית ושירות אישי.
+
+## Legal & Policy
+
+### Privacy Policy
+https://ticketgo-e9354a51.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://ticketgo-e9354a51.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://ticketgo-e9354a51.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About TicketGo
+TicketGo is a business in the כדורגל וספורט בינלאומי industry.
+
+## Target Audience
+אוהדי כדורגל בינלאומי
+
+## Industry
+כדורגל וספורט בינלאומי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://ticketgo-e9354a51.zappy5.app/sitemap.xml
+- **Robots.txt**: https://ticketgo-e9354a51.zappy5.app/robots.txt
